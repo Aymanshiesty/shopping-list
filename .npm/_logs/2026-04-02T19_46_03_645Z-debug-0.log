@@ -1,0 +1,36 @@
+0 verbose cli /Users/aimann/.nvm/versions/node/v24.14.0/bin/node /Users/aimann/.nvm/versions/node/v24.14.0/bin/npm
+1 info using npm@11.9.0
+2 info using node@v24.14.0
+3 silly config load:file:/Users/aimann/.nvm/versions/node/v24.14.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/aimann/Library/Caches/typescript/6.0/.npmrc
+5 silly config load:file:/Users/aimann/.npmrc
+6 silly config load:file:/Users/aimann/.nvm/versions/node/v24.14.0/etc/npmrc
+7 verbose title npm install types-registry@latest
+8 verbose argv "install" "--ignore-scripts" "types-registry@latest"
+9 verbose logfile logs-max:10 dir:/Users/aimann/.npm/_logs/2026-04-02T19_46_03_645Z-
+10 verbose logfile /Users/aimann/.npm/_logs/2026-04-02T19_46_03_645Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly packumentCache corgi:https://registry.npmjs.org/types-registry cache-miss
+14 http cache https://registry.npmjs.org/types-registry 13ms (cache hit)
+15 silly packumentCache corgi:https://registry.npmjs.org/types-registry set size:621052 disposed:false
+16 silly idealTree buildDeps
+17 silly fetch manifest types-registry@0.1.763
+18 silly packumentCache full:https://registry.npmjs.org/types-registry cache-miss
+19 http cache https://registry.npmjs.org/types-registry 4ms (cache hit)
+20 silly packumentCache full:https://registry.npmjs.org/types-registry set size:1340546 disposed:false
+21 silly placeDep ROOT types-registry@0.1.763 REPLACE for:  want: 0.1.763
+22 silly reify moves {}
+23 silly audit bulk request {
+23 silly audit   '@types/react': [ '19.2.14' ],
+23 silly audit   csstype: [ '3.2.3' ],
+23 silly audit   'types-registry': [ '0.1.763' ]
+23 silly audit }
+24 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 783ms
+25 silly audit report {}
+26 verbose cwd /Users/aimann/Library/Caches/typescript/6.0
+27 verbose os Darwin 24.5.0
+28 verbose node v24.14.0
+29 verbose npm  v11.9.0
+30 verbose exit 0
+31 info ok

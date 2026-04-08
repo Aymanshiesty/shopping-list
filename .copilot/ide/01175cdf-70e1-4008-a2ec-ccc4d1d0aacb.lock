@@ -1,0 +1,14 @@
+{
+  "socketPath": "/var/folders/v1/f7ddpr2j3zd39dm7vmsxss5c0000gn/T/mcp-tGK7Lo/mcp.sock",
+  "scheme": "unix",
+  "headers": {
+    "Authorization": "Nonce 5c86df56-77d9-45e0-9ed7-57a6889c10bd"
+  },
+  "pid": 55479,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1775159145915,
+  "workspaceFolders": [
+    "/Users/aimann/development/mod2/arrays"
+  ],
+  "isTrusted": true
+}

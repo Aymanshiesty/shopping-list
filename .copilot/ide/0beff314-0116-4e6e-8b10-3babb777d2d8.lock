@@ -1,0 +1,14 @@
+{
+  "socketPath": "/var/folders/v1/f7ddpr2j3zd39dm7vmsxss5c0000gn/T/mcp-4JaYC5/mcp.sock",
+  "scheme": "unix",
+  "headers": {
+    "Authorization": "Nonce fe755075-339c-4963-98eb-1c57af3ce341"
+  },
+  "pid": 64112,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1775504487263,
+  "workspaceFolders": [
+    "/Users/aimann"
+  ],
+  "isTrusted": true
+}

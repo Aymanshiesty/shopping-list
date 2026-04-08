@@ -1,0 +1,7 @@
+[color]
+	ui = true
+[user]
+	name = ayman faiz
+	email = faizayman94@gmail.com
+[init]
+	defaultBranch = main

@@ -1,0 +1,136 @@
+0 verbose cli /Users/aimann/.nvm/versions/node/v24.14.0/bin/node /Users/aimann/.nvm/versions/node/v24.14.0/bin/npm
+1 info using npm@11.9.0
+2 info using node@v24.14.0
+3 silly config load:file:/Users/aimann/.nvm/versions/node/v24.14.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/aimann/Library/Caches/typescript/6.0/.npmrc
+5 silly config load:file:/Users/aimann/.npmrc
+6 silly config load:file:/Users/aimann/.nvm/versions/node/v24.14.0/etc/npmrc
+7 verbose title npm install @types/semver@ts6.0 @types/eslint-config-prettier@ts6.0 @types/fs-extra@ts6.0 @types/mocha@ts6.0 @types/path-browserify@ts6.0 @types/tmp@ts6.0
+8 verbose argv "install" "--ignore-scripts" "@types/semver@ts6.0" "@types/eslint-config-prettier@ts6.0" "@types/fs-extra@ts6.0" "@types/mocha@ts6.0" "@types/path-browserify@ts6.0" "@types/tmp@ts6.0" "--save-dev" "--user-agent" "typesInstaller/6.0.2"
+9 verbose logfile logs-max:10 dir:/Users/aimann/.npm/_logs/2026-04-08T06_08_46_021Z-
+10 verbose logfile /Users/aimann/.npm/_logs/2026-04-08T06_08_46_021Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly packumentCache corgi:https://registry.npmjs.org/@types%2fsemver cache-miss
+14 silly packumentCache corgi:https://registry.npmjs.org/@types%2feslint-config-prettier cache-miss
+15 silly packumentCache corgi:https://registry.npmjs.org/@types%2ffs-extra cache-miss
+16 silly packumentCache corgi:https://registry.npmjs.org/@types%2fmocha cache-miss
+17 silly packumentCache corgi:https://registry.npmjs.org/@types%2fpath-browserify cache-miss
+18 silly packumentCache corgi:https://registry.npmjs.org/@types%2ftmp cache-miss
+19 http fetch GET 200 https://registry.npmjs.org/@types%2feslint-config-prettier 668ms (cache miss)
+20 silly packumentCache corgi:https://registry.npmjs.org/@types%2feslint-config-prettier set size:undefined disposed:false
+21 http fetch GET 200 https://registry.npmjs.org/@types%2fmocha 675ms (cache miss)
+22 silly packumentCache corgi:https://registry.npmjs.org/@types%2fmocha set size:undefined disposed:false
+23 http fetch GET 200 https://registry.npmjs.org/@types%2ffs-extra 683ms (cache miss)
+24 silly packumentCache corgi:https://registry.npmjs.org/@types%2ffs-extra set size:undefined disposed:false
+25 http fetch GET 200 https://registry.npmjs.org/@types%2fsemver 848ms (cache miss)
+26 silly packumentCache corgi:https://registry.npmjs.org/@types%2fsemver set size:undefined disposed:false
+27 http fetch GET 200 https://registry.npmjs.org/@types%2fpath-browserify 1034ms (cache miss)
+28 silly packumentCache corgi:https://registry.npmjs.org/@types%2fpath-browserify set size:undefined disposed:false
+29 http fetch GET 200 https://registry.npmjs.org/@types%2ftmp 1046ms (cache miss)
+30 silly packumentCache corgi:https://registry.npmjs.org/@types%2ftmp set size:undefined disposed:false
+31 silly idealTree buildDeps
+32 silly fetch manifest @types/eslint-config-prettier@6.11.3
+33 silly packumentCache full:https://registry.npmjs.org/@types%2feslint-config-prettier cache-miss
+34 http fetch GET 200 https://registry.npmjs.org/@types%2feslint-config-prettier 176ms (cache miss)
+35 silly packumentCache full:https://registry.npmjs.org/@types%2feslint-config-prettier set size:undefined disposed:false
+36 silly fetch manifest @types/mocha@10.0.10
+37 silly packumentCache full:https://registry.npmjs.org/@types%2fmocha cache-miss
+38 http fetch GET 200 https://registry.npmjs.org/@types%2fmocha 370ms (cache miss)
+39 silly packumentCache full:https://registry.npmjs.org/@types%2fmocha set size:undefined disposed:false
+40 silly fetch manifest @types/fs-extra@11.0.4
+41 silly packumentCache full:https://registry.npmjs.org/@types%2ffs-extra cache-miss
+42 http fetch GET 200 https://registry.npmjs.org/@types%2ffs-extra 210ms (cache miss)
+43 silly packumentCache full:https://registry.npmjs.org/@types%2ffs-extra set size:undefined disposed:false
+44 silly fetch manifest @types/semver@7.7.1
+45 silly packumentCache full:https://registry.npmjs.org/@types%2fsemver cache-miss
+46 http fetch GET 200 https://registry.npmjs.org/@types%2fsemver 380ms (cache miss)
+47 silly packumentCache full:https://registry.npmjs.org/@types%2fsemver set size:undefined disposed:false
+48 silly fetch manifest @types/path-browserify@1.0.3
+49 silly packumentCache full:https://registry.npmjs.org/@types%2fpath-browserify cache-miss
+50 http fetch GET 200 https://registry.npmjs.org/@types%2fpath-browserify 731ms (cache miss)
+51 silly packumentCache full:https://registry.npmjs.org/@types%2fpath-browserify set size:undefined disposed:false
+52 silly fetch manifest @types/tmp@0.2.6
+53 silly packumentCache full:https://registry.npmjs.org/@types%2ftmp cache-miss
+54 http fetch GET 200 https://registry.npmjs.org/@types%2ftmp 881ms (cache miss)
+55 silly packumentCache full:https://registry.npmjs.org/@types%2ftmp set size:undefined disposed:false
+56 silly placeDep ROOT @types/eslint-config-prettier@6.11.3 OK for:  want: 6.11.3
+57 silly placeDep ROOT @types/fs-extra@11.0.4 OK for:  want: 11.0.4
+58 silly placeDep ROOT @types/mocha@10.0.10 OK for:  want: 10.0.10
+59 silly placeDep ROOT @types/path-browserify@1.0.3 OK for:  want: 1.0.3
+60 silly placeDep ROOT @types/semver@7.7.1 OK for:  want: 7.7.1
+61 silly placeDep ROOT @types/tmp@0.2.6 OK for:  want: 0.2.6
+62 silly fetch manifest @types/node@*
+63 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+64 silly fetch manifest @types/jsonfile@*
+65 silly packumentCache full:https://registry.npmjs.org/@types%2fjsonfile cache-miss
+66 http fetch GET 200 https://registry.npmjs.org/@types%2fjsonfile 222ms (cache miss)
+67 silly packumentCache full:https://registry.npmjs.org/@types%2fjsonfile set size:undefined disposed:false
+68 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 1899ms (cache miss)
+69 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:undefined disposed:false
+70 silly placeDep ROOT @types/jsonfile@6.1.4 OK for: @types/fs-extra@11.0.4 want: *
+71 silly placeDep ROOT @types/node@25.5.2 OK for: @types/fs-extra@11.0.4 want: *
+72 silly fetch manifest undici-types@~7.18.0
+73 silly packumentCache full:https://registry.npmjs.org/undici-types cache-miss
+74 http fetch GET 200 https://registry.npmjs.org/undici-types 182ms (cache miss)
+75 silly packumentCache full:https://registry.npmjs.org/undici-types set size:undefined disposed:false
+76 silly placeDep ROOT undici-types@7.18.2 OK for: @types/node@25.5.2 want: ~7.18.0
+77 silly reify moves {}
+78 silly audit bulk request {
+78 silly audit   '@types/react': [ '19.2.14' ],
+78 silly audit   csstype: [ '3.2.3' ],
+78 silly audit   'types-registry': [ '0.1.764' ],
+78 silly audit   '@types/eslint-config-prettier': [ '6.11.3' ],
+78 silly audit   '@types/fs-extra': [ '11.0.4' ],
+78 silly audit   '@types/mocha': [ '10.0.10' ],
+78 silly audit   '@types/path-browserify': [ '1.0.3' ],
+78 silly audit   '@types/semver': [ '7.7.1' ],
+78 silly audit   '@types/tmp': [ '0.2.6' ],
+78 silly audit   '@types/jsonfile': [ '6.1.4' ],
+78 silly audit   '@types/node': [ '25.5.2' ],
+78 silly audit   'undici-types': [ '7.18.2' ]
+78 silly audit }
+79 http cache @types/node@https://registry.npmjs.org/@types/node/-/node-25.5.2.tgz 0ms (cache hit)
+80 http cache @types/jsonfile@https://registry.npmjs.org/@types/jsonfile/-/jsonfile-6.1.4.tgz 0ms (cache hit)
+81 http cache undici-types@https://registry.npmjs.org/undici-types/-/undici-types-7.18.2.tgz 0ms (cache hit)
+82 http cache @types/path-browserify@https://registry.npmjs.org/@types/path-browserify/-/path-browserify-1.0.3.tgz 0ms (cache hit)
+83 http cache @types/semver@https://registry.npmjs.org/@types/semver/-/semver-7.7.1.tgz 0ms (cache hit)
+84 http cache @types/tmp@https://registry.npmjs.org/@types/tmp/-/tmp-0.2.6.tgz 0ms (cache hit)
+85 http cache @types/fs-extra@https://registry.npmjs.org/@types/fs-extra/-/fs-extra-11.0.4.tgz 0ms (cache hit)
+86 http cache @types/mocha@https://registry.npmjs.org/@types/mocha/-/mocha-10.0.10.tgz 0ms (cache hit)
+87 http cache @types/eslint-config-prettier@https://registry.npmjs.org/@types/eslint-config-prettier/-/eslint-config-prettier-6.11.3.tgz 0ms (cache hit)
+88 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-25.5.2.tgz. Extracting by manifest.
+89 silly tarball no local data for @types/jsonfile@https://registry.npmjs.org/@types/jsonfile/-/jsonfile-6.1.4.tgz. Extracting by manifest.
+90 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-7.18.2.tgz. Extracting by manifest.
+91 silly tarball no local data for @types/path-browserify@https://registry.npmjs.org/@types/path-browserify/-/path-browserify-1.0.3.tgz. Extracting by manifest.
+92 silly tarball no local data for @types/semver@https://registry.npmjs.org/@types/semver/-/semver-7.7.1.tgz. Extracting by manifest.
+93 silly tarball no local data for @types/tmp@https://registry.npmjs.org/@types/tmp/-/tmp-0.2.6.tgz. Extracting by manifest.
+94 silly tarball no local data for @types/fs-extra@https://registry.npmjs.org/@types/fs-extra/-/fs-extra-11.0.4.tgz. Extracting by manifest.
+95 silly tarball no local data for @types/mocha@https://registry.npmjs.org/@types/mocha/-/mocha-10.0.10.tgz. Extracting by manifest.
+96 silly tarball no local data for @types/eslint-config-prettier@https://registry.npmjs.org/@types/eslint-config-prettier/-/eslint-config-prettier-6.11.3.tgz. Extracting by manifest.
+97 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-7.18.2.tgz 212ms (cache miss)
+98 http fetch GET 200 https://registry.npmjs.org/@types/semver/-/semver-7.7.1.tgz 216ms (cache miss)
+99 http fetch GET 200 https://registry.npmjs.org/@types/jsonfile/-/jsonfile-6.1.4.tgz 363ms (cache miss)
+100 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 376ms
+101 silly audit report {}
+102 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-25.5.2.tgz 621ms (cache miss)
+103 http fetch GET 200 https://registry.npmjs.org/@types/eslint-config-prettier/-/eslint-config-prettier-6.11.3.tgz 692ms (cache miss)
+104 http fetch GET 200 https://registry.npmjs.org/@types/tmp/-/tmp-0.2.6.tgz 695ms (cache miss)
+105 http fetch GET 200 https://registry.npmjs.org/@types/mocha/-/mocha-10.0.10.tgz 702ms (cache miss)
+106 http fetch GET 200 https://registry.npmjs.org/@types/fs-extra/-/fs-extra-11.0.4.tgz 703ms (cache miss)
+107 http fetch GET 200 https://registry.npmjs.org/@types/path-browserify/-/path-browserify-1.0.3.tgz 704ms (cache miss)
+108 silly ADD node_modules/undici-types
+109 silly ADD node_modules/@types/node
+110 silly ADD node_modules/@types/jsonfile
+111 silly ADD node_modules/@types/tmp
+112 silly ADD node_modules/@types/semver
+113 silly ADD node_modules/@types/path-browserify
+114 silly ADD node_modules/@types/mocha
+115 silly ADD node_modules/@types/fs-extra
+116 silly ADD node_modules/@types/eslint-config-prettier
+117 verbose cwd /Users/aimann/Library/Caches/typescript/6.0
+118 verbose os Darwin 24.5.0
+119 verbose node v24.14.0
+120 verbose npm  v11.9.0
+121 verbose exit 0
+122 info ok

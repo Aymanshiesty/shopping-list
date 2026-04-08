@@ -1,0 +1,51 @@
+0 verbose cli /Users/aimann/.nvm/versions/node/v24.14.0/bin/node /Users/aimann/.nvm/versions/node/v24.14.0/bin/npm
+1 info using npm@11.9.0
+2 info using node@v24.14.0
+3 silly config load:file:/Users/aimann/.nvm/versions/node/v24.14.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/aimann/Library/Caches/typescript/6.0/.npmrc
+5 silly config load:file:/Users/aimann/.npmrc
+6 silly config load:file:/Users/aimann/.nvm/versions/node/v24.14.0/etc/npmrc
+7 verbose title npm install types-registry@latest
+8 verbose argv "install" "--ignore-scripts" "types-registry@latest"
+9 verbose logfile logs-max:10 dir:/Users/aimann/.npm/_logs/2026-04-08T06_56_25_673Z-
+10 verbose logfile /Users/aimann/.npm/_logs/2026-04-08T06_56_25_673Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly logfile done cleaning log files
+14 silly packumentCache corgi:https://registry.npmjs.org/types-registry cache-miss
+15 http fetch GET 200 https://registry.npmjs.org/types-registry 642ms (cache revalidated)
+16 silly packumentCache corgi:https://registry.npmjs.org/types-registry set size:621582 disposed:false
+17 silly idealTree buildDeps
+18 silly fetch manifest types-registry@0.1.764
+19 silly packumentCache full:https://registry.npmjs.org/types-registry cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/types-registry 176ms (cache revalidated)
+21 silly packumentCache full:https://registry.npmjs.org/types-registry set size:1342268 disposed:false
+22 silly placeDep ROOT types-registry@0.1.764 REPLACE for:  want: 0.1.764
+23 silly reify moves {}
+24 silly audit bulk request {
+24 silly audit   '@types/eslint-config-prettier': [ '6.11.3' ],
+24 silly audit   '@types/fs-extra': [ '11.0.4' ],
+24 silly audit   '@types/jsonfile': [ '6.1.4' ],
+24 silly audit   '@types/mocha': [ '10.0.10' ],
+24 silly audit   '@types/node': [ '25.5.2' ],
+24 silly audit   '@types/path-browserify': [ '1.0.3' ],
+24 silly audit   '@types/react': [ '19.2.14' ],
+24 silly audit   '@types/semver': [ '7.7.1' ],
+24 silly audit   '@types/source-map-support': [ '0.5.10' ],
+24 silly audit   '@types/tmp': [ '0.2.6' ],
+24 silly audit   '@types/utf-8-validate': [ '5.0.2' ],
+24 silly audit   '@types/vscode': [ '1.110.0' ],
+24 silly audit   '@types/xml2js': [ '0.4.14' ],
+24 silly audit   csstype: [ '3.2.3' ],
+24 silly audit   'source-map': [ '0.6.1' ],
+24 silly audit   'undici-types': [ '7.18.2' ],
+24 silly audit   'types-registry': [ '0.1.764' ]
+24 silly audit }
+25 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 311ms
+26 silly audit report {}
+27 verbose cwd /Users/aimann/Library/Caches/typescript/6.0
+28 verbose os Darwin 24.5.0
+29 verbose node v24.14.0
+30 verbose npm  v11.9.0
+31 verbose exit 0
+32 info ok
